@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muppa Dhanasree | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Animation -->
+  <div class="background"></div>
+
+  <!-- Header -->
+  <header>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <a href="#" class="logo">Muppa Dhanasree</a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header> 
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-img">
+      <img src="c:/Users/dhana/Downloads/1000101492.jpg" alt="Profile Photo">
+    </div>
+    <div class="home-content">
+      <h2>Hi, It's <span>Muppa Dhanasree</span></h2>
+      <h3 class="typing-text"><b>I'm a</b> <span></span></h3>
+      <p><h4>
+        A 2nd-year Computer Science student at SRM Institute of Science and Technology, Kattankulathur. 
+        I’m passionate about exploring how technology can solve real-world problems, and I enjoy building 
+        projects that bring ideas to life.
+        <br><br>
+        My interests span across frontend development, object-oriented programming, and operating systems. 
+        Outside academics, I love experimenting with new tools and collaborating on projects. 
+        I’m currently <b>open to internships and opportunities</b> where I can apply my skills and grow.</h4>
+      </p>
+            <div class="social-icons">
+        <a href="https://www.linkedin.com/in/dhanasree-muppa-554823351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/dhana301126"><i class="fa-brands fa-github"></i></a>
+        <a href="https://x.com/d21491_vijji?t=43fnGp897Z0G434VTfaDsQ&s=09"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/dhana_vijji?igsh=MXkweWxpbGF0aW00ZQ=="><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+  </section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <i class="devicon-c-plain colored"></i>
+      <h3>C</h3>
+      <div class="progress"><div class="bar bar-c">90%</div></div>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-cplusplus-plain colored"></i>
+      <h3>C++</h3>
+      <div class="progress"><div class="bar bar-cpp">80%</div></div>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-python-plain colored"></i>
+      <h3>Python</h3>
+      <div class="progress"><div class="bar bar-python">90%</div></div>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-html5-plain colored"></i>
+      <h3>HTML</h3>
+      <div class="progress"><div class="bar bar-html">78%</div></div>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-css3-plain colored"></i>
+      <h3>CSS</h3>
+      <div class="progress"><div class="bar bar-css">75%</div></div>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-java-plain colored"></i>
+      <h3>Java</h3>
+      <div class="progress"><div class="bar bar-java">80%</div></div>
+    </div>
+
+  </div>
+</section>
+<br>
+<br>
+<br>
+
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2 class="section-title">🎓 Education</h2>
+    <ul>
+      <li><b>Ravindra Bharathi Public School</b> — Studied till 10th Standard</li>
+      <li><b>FIITJEE, Vijayawada</b> — Completed Intermediate (2 years)</li>
+      <li><b>SRM Institute of Science and Technology, Kattankulathur, Chennai</b> — Currently pursuing B.Tech 2nd year</li>
+    </ul>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2 class="section-title">💼 Experience</h2>
+    <div class="exp-card">
+      <p>Currently <b>Open to Work</b> — Looking for internships & opportunities in tech.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 class="section-title">📞 Contact Me</h2>
+    <div class="contact-card">
+      <p><i class="fa-solid fa-phone"></i> <b>Phone:</b> +91 8985979896</p>
+      <p><i class="fa-solid fa-envelope"></i> <b>Email:</b> dhanasreemuppa@gmail.com</p>
+    </div>
+  </section>
+
+  <script>
+    function toggleSkill(skillCard) {
+      let bar = skillCard.querySelector(".progress");
+      bar.classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
